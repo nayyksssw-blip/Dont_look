@@ -1,23 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+<title>Rock Paper Scissors</title>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="text-center">
-  <img src="v23.jpg" class="rounded" alt="...">
-<img src="jsh.png" class="img-fluid" alt="...">
-</div>
-    <p>Rock: 0</p>
-    <p>Paper: 1</p>
-    <p>Scissors: 2</p>
-    <label for="user-input">Enter your choice:</label>
-    <input id="user-input" type="text" name="user-input">
-    <button onclick="PlayGame()">Submit</button>
 
-    <script src="index.js"></script>
+<body>
+<h1>ROCK PAPER SCISSORS</h1>
+
+<div class="score">
+Player: <span id="playerScore">0</span>
+|
+Computer: <span id="computerScore">0</span>
+</div>
+
+<div class="cards">
+
+<div class="card" onclick="playGame('rock')">
+<div class="icon">✊</div>
+<h2>ROCK</h2>
+</div>
+
+<div class="card" onclick="playGame('paper')">
+<div class="icon">✋</div>
+<h2>PAPER</h2>
+</div>
+
+<div class="card" onclick="playGame('scissors')">
+<div class="icon">✌️</div>
+<h2>SCISSORS</h2>
+</div>
+
+</div>
+<div class="result">
+<p id="playerChoice">Player: -</p>
+<p id="computerChoice">Computer: -</p>
+<h2 id="result">Choose your weapon!</h2>
+</div>
+
+<button onclick="resetGame()">RESET</button>\
+
+<script src="script.js"></script>
+
 </body>
 </html>
